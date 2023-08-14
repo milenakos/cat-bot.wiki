@@ -2,4 +2,12 @@
 
 This wiki will contain information about various events, moments, and other stuff which would be considered "lore". Anyone who encountered some event themselves are free to edit the wiki page for it with extra details.
 
-here goes a table idk how to do them in markdown yet
+For actual usage and other information about Cat Bot, please check out our [Discord Server](https://discord.gg/WCTzD3YQEk)
+
+Events | Rarity
+---|---
+[The August 14th Incident] [Famoke Macro] [The Origin of Cat Image] [Hosts] | Easy
+[Sus Grow] [Cat Rains] [Long Downtime] | Normal
+[Funny Reset] [Trade Dupe] [Black or Red] [Tax Lore] | Hard
+[Secret Crashes] [the Mental Health server] [FBI Seize] | Insane
+
