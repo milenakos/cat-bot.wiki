@@ -6,7 +6,7 @@ Cat has switched many hosts, and for the most part they were referenced by their
   > Definitely a host ever, very unstable for Discord bots. It's good for quick stuff, but if you want to get serious its terrible.
 
 - Host 1: HeyDerDahl
-  > This actually provided a full-blown VPS. It went pretty well but then their hard drivers got flood with water lmao
+  > This actually provided a full-blown VPS. It went pretty well but then their hard drives got flood with water lmao
 
 - Host 2: Avex Host
   > This one closed 2 days after cat started using it, can't say much more.
