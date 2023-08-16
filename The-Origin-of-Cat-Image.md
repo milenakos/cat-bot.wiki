@@ -8,4 +8,4 @@ _only after that or around that time i uploaded the image online_", to The Trash
 
 There, the "Cat Chain" Discord thread was created, where people would send The Starng Cat stickers (you can see that [here](https://www.youtube.com/watch?v=iFWXP_RFXyc)).
 
-Around this time, Milenakos created the Cat Stand, which was a parody of "beave tribe", "moai cult", etc. servers. Milenakos made multiple Discord bots before, so he decided to create "Cat Bot", not yet knowing what he started.
+Around this time, Milenakos created the Cat Stand, which was a parody of "beave tribe", "moai cult", etc. servers. Milenakos made multiple Discord bots before, so he decided to create "Cat Bot", not yet knowing what she started.
