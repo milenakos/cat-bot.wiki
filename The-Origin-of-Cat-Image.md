@@ -1,5 +1,3 @@
-# The Origin of Cat Image
-
 The original staring cat image was uploaded to Instagram at Nov 30, 2017 by user "pathologicals".
 
 Some time later, The Trash Cell (quote) "_stumbled upon a funny distorted staring cat image and did some big color corrections and cropped the image to make it look nice and contrasty_
