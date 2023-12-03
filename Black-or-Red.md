@@ -1,6 +1,6 @@
 Around November 14th - 19th, 2022, there was a bug which would periodically completely wipe the database (not to worry, we have backups!). However, Cat Bot could have also just randomly gone offline (because it can).
 
-That "roulette" happened about 7 times on The Trash Server and users started sending red and black circles before it was even announced whenever cat went down.
+That "roulette" happened about 5-7 times on The Trash Server and users started sending red and black circles before it was even announced whenever cat went down.
 
 It stopped happening November 19th, when the bug was fixed.
 
