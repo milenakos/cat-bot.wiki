@@ -1,4 +1,4 @@
-At November 22th, 2022, the Cat Bot host went offline. At that time I decided to temporary host a Cat Bot instance on my own computer, allowing anyone to receive infinitely many cats for fun. It would be reverted when Cat Bot comes back online.
+At November 22th, 2022, the Cat Bot host went offline (read main article about that [here](https://github.com/milena-kos/cat-bot/wiki/Long-Downtime)). At that time I decided to temporary host a Cat Bot instance on my own computer, allowing anyone to receive infinitely many cats for fun. It would be reverted when Cat Bot comes back online.
 
 ![image](https://github.com/milena-kos/cat-bot/assets/75163549/ce502159-d980-45d0-8b8a-5b314e0250c1)
 
