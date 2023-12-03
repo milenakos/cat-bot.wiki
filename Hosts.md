@@ -15,7 +15,7 @@ Cat has switched many hosts, and for the most part they were referenced by their
   > This one is bad. Admins definitely got it illegally, there are tons of ads, referral programs and how cat got away from it is truly magnificent. See the [FBI Seize] article for more info.
 
 - Host 4: BotShard (dead)
-  > It was a very stable host with 99.9% uptime and good support! (I was actually on their support team, and they gave me VIP node for free :3). However it was shutdown in November due to various price.
+  > It was a very stable host with 99.9% uptime and good support! (I was actually on their support team, and they gave me VIP node for free :3). However it was shutdown in November due to various reasons.
 
 - Host 5: Bot-Hosting.net
   > Decent. Kinda similar to Mythical Nodes but a lot less sketchy. Wasn't enough to cover Cat Bot resource usage though
