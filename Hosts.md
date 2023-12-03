@@ -18,7 +18,7 @@ Cat has switched many hosts, and for the most part they were referenced by their
   > It was a very stable host with 99.9% uptime and good support! (I was actually on their support team, and they gave me VIP node for free :3). However it was shutdown in November due to various price.
 
 - Host 5: Bot-Hosting.net
- > Decent. Kinda similar to Mythical Nodes but a lot less sketchy. Wasn't enough to cover Cat Bot resource usage though
+  > Decent. Kinda similar to Mythical Nodes but a lot less sketchy. Wasn't enough to cover Cat Bot resource usage though
 
 - Host 6: <Generic Paid VPS Host> (current)
- > Very reasonably priced, I'm happy with it. I'm not gonna mention it here due to you quite literally not needing this information (it is exclusive to Russia). Look into DigitalOcean instead.
+  > Very reasonably priced, I'm happy with it. I'm not gonna mention it here due to you quite literally not needing this information (it is exclusive to Russia). Look into DigitalOcean instead.
