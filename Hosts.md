@@ -20,5 +20,5 @@ Cat has switched many hosts, and for the most part they were referenced by their
 - Host 5: Bot-Hosting.net
   > Decent. Kinda similar to Mythical Nodes but a lot less sketchy. Wasn't enough to cover Cat Bot resource usage though
 
-- Host 6: \<Generic Paid VPS Host\> (current)
-  > Very reasonably priced, I'm happy with it. I'm not gonna mention it here due to you quite literally not needing this information (it is exclusive to Russia). Look into DigitalOcean instead.
+- Host 6: SpaceWeb (current)
+  > Very reasonably priced, I'm happy with it. It is exclusive to Russia, look into DigitalOcean instead.
