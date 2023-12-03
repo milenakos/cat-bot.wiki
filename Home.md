@@ -9,5 +9,5 @@ Events | Rarity
 [The August 14th Incident](https://github.com/milena-kos/cat-bot/wiki/The-August-14th-Incident) • [Famoke Macro] • [The Origin of Cat Image](https://github.com/milena-kos/cat-bot/wiki/The-Origin-of-Cat-Image) • [Hosts](https://github.com/milena-kos/cat-bot/wiki/Hosts) | Easy
 [Sus Grow] • [Cat Rains] • [Long Downtime] | Normal
 [Funny Reset] • [Trade Dupe] • [Black or Red] • [Tax Lore] • [Blame FreshPenguin] | Hard
-[Secret Crashes] • [the Mental Health server] • [FBI Seize] | Insane
+[Secret Crashes] • [the Mental Health server] • [FBI Seize](https://github.com/milena-kos/cat-bot/wiki/FBI-Seize) | Insane
 
