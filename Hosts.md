@@ -2,8 +2,8 @@ For those unaware, "host" is a computer which constantly runs some code. It is o
 
 Cat has switched many hosts, and for the most part they were referenced by their count. Here are all the hosts along with a bit of history with their usage with cat.
 
-- Host 0: Repl.it (pending dead for free)
-  > Definitely a host ever, very unstable for Discord bots. It's good for quick stuff, but if you want to get serious its terrible. Shuts down free hosting in 2024.
+- Host 0: Repl.it (dead if free)
+  > Definitely a host ever, very unstable for Discord bots. It's good for quick stuff, but if you want to get serious its terrible. Shut down free hosting in 2024.
 
 - Host 1: HeyDerDahl (dead)
   > This actually provided a full-blown VPS. It went pretty well but then their hard drives got flood with water lmao
