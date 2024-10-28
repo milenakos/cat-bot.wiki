@@ -2,7 +2,7 @@
 
 This wiki will contain information about various events, moments, and other stuff which would be considered "lore". Anyone who encountered some event themselves are free to edit the wiki page for it with extra details.
 
-For actual usage and other information about Cat Bot, please check out our [Discord Server](https://discord.gg/staring)
+For actual usage and other information about Cat Bot, please check out our [Discord Server](https://discord.gg/staring), or view [the other wiki](https://wiki.minkos.lol).
 
 Events | Rarity
 ---|---
